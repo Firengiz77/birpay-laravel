@@ -1,6 +1,6 @@
 <?php
 
-namespace YourVendor\Birpay;
+namespace Firengiz77\Birpay;
 
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;

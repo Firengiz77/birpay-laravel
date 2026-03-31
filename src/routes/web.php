@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use YourVendor\Birpay\Http\Controllers\PaymentController;
+use Firengiz77\Birpay\Http\Controllers\PaymentController;
 
 Route::prefix('payment')
     ->name('payment.')

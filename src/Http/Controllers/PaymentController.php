@@ -1,12 +1,12 @@
 <?php
 
-namespace YourVendor\Birpay\Http\Controllers;
+namespace Firengiz77\Birpay\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Routing\Controller;
 use Illuminate\Support\Facades\Log;
-use YourVendor\Birpay\Birpay;
+use Firengiz77\Birpay\Birpay;
 
 class PaymentController extends Controller
 {

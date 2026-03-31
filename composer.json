@@ -1,5 +1,5 @@
 {
-    "name": "your-vendor/birpay-laravel",
+    "name": "firengiz77/birpay-laravel",
     "description": "Laravel package for Birpay payment gateway integration",
     "type": "library",
     "license": "MIT",
@@ -12,16 +12,16 @@
     },
     "autoload": {
         "psr-4": {
-            "YourVendor\\Birpay\\": "src/"
+            "Firengiz77\\Birpay\\": "src/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "YourVendor\\Birpay\\BirpayServiceProvider"
+                "Firengiz77\\Birpay\\BirpayServiceProvider"
             ],
             "aliases": {
-                "Birpay": "YourVendor\\Birpay\\Facades\\Birpay"
+                "Birpay": "Firengiz77\\Birpay\\Facades\\Birpay"
             }
         }
     },
