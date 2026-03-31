@@ -31,7 +31,7 @@ BIRPAY_RETURN_URL=https://your-app.com/payment/callback
 ### Create a payment
 
 ```php
-use YourVendor\Birpay\Birpay;
+use Firengiz77\Birpay\Birpay;
 
 $paymentData = Birpay::createPayment($order, $price, $installmentMonths);
 $confirmUrl  = $paymentData['confirmation']['confirmUrl'] ?? null;
