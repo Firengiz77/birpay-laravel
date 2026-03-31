@@ -5,7 +5,7 @@ Laravel integration package for the [Birpay](https://birpay.az) payment gateway.
 ## Installation
 
 ```bash
-composer require your-vendor/birpay-laravel
+composer require firengiz77/birpay-laravel
 ```
 
 Publish the config file:
